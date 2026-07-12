@@ -13,14 +13,7 @@
 
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="SEV, terug naar boven">
-      <svg class="crest" viewBox="0 0 60 72" role="img" aria-label="SEV 1962">
-        <path d="M4 3h52v40c0 13-10 22-26 27C14 65 4 56 4 43V3Z" fill="#075034" stroke="currentColor" stroke-width="2"/>
-        <path d="M7 6h46L7 58Z" fill="#f4f0e7" opacity=".98"/>
-        <text x="15" y="21" class="crest-letter">S</text>
-        <text x="27" y="38" class="crest-letter">E</text>
-        <text x="41" y="56" class="crest-letter">V</text>
-        <text x="37" y="15" class="crest-year">1962</text>
-      </svg>
+      <img class="crest crest-image" src="assets/sev-logo.png" alt="SEV-logo, opgericht in 1962">
       <span><b>SEV</b><small>Sport &amp; Vriendschap</small></span>
     </a>
     <nav aria-label="Hoofdnavigatie">
@@ -118,11 +111,46 @@
         <p class="reveal">Iedere levensfase heeft een eigen ritme. Bij SEV blijf je onderdeel van hetzelfde verhaal.</p>
       </div>
       <div class="journey-track">
-        <article class="journey-card reveal"><b>02–06</b><h3>Spelen</h3><p>Peuters en kleuters ontdekken de bal, het veld en elkaar.</p><span>01</span></article>
-        <article class="journey-card reveal"><b>07–18</b><h3>Groeien</h3><p>Jeugdteams leren samen winnen, verliezen en verantwoordelijkheid nemen.</p><span>02</span></article>
-        <article class="journey-card reveal"><b>18–35</b><h3>Presteren</h3><p>Recreatief of ambitieus: iedereen vindt het niveau dat past.</p><span>03</span></article>
-        <article class="journey-card reveal"><b>35–60</b><h3>Verbinden</h3><p>Voetballen, coachen, organiseren en iets teruggeven aan de club.</p><span>04</span></article>
-        <article class="journey-card reveal"><b>60+</b><h3>Blijven</h3><p>Walking Football houdt lichaam, vriendschappen en verhalen in beweging.</p><span>05</span></article>
+        <article class="journey-card reveal">
+          <button class="journey-card-flip" type="button" aria-expanded="false" aria-label="Lees meer over Spelen, 2 tot 6 jaar">
+            <span class="journey-card-inner">
+              <span class="journey-card-face journey-card-front"><img src="assets/groeit-1.jpg" alt="Jonge kinderen die voetballen bij SEV"><span class="journey-card-overlay"><b>02–06</b><strong>Spelen</strong><small>Ontdek meer <i>↗</i></small></span><em>01</em></span>
+              <span class="journey-card-face journey-card-back"><span class="card-back-top"><b>02–06</b><small>Terug <i>↺</i></small></span><strong>Spelen</strong><p>Peuters en kleuters ontdekken de bal, het veld en elkaar. Zonder druk, met heel veel plezier.</p></span>
+            </span>
+          </button>
+        </article>
+        <article class="journey-card reveal">
+          <button class="journey-card-flip" type="button" aria-expanded="false" aria-label="Lees meer over Groeien, 7 tot 18 jaar">
+            <span class="journey-card-inner">
+              <span class="journey-card-face journey-card-front"><img src="assets/groeit-2.jpg" alt="Jeugdteam in een kring met de trainer"><span class="journey-card-overlay"><b>07–18</b><strong>Groeien</strong><small>Ontdek meer <i>↗</i></small></span><em>02</em></span>
+              <span class="journey-card-face journey-card-back"><span class="card-back-top"><b>07–18</b><small>Terug <i>↺</i></small></span><strong>Groeien</strong><p>Jeugdteams leren samen winnen, verliezen en verantwoordelijkheid nemen — op het veld en daarbuiten.</p></span>
+            </span>
+          </button>
+        </article>
+        <article class="journey-card reveal">
+          <button class="journey-card-flip" type="button" aria-expanded="false" aria-label="Lees meer over Presteren, 18 tot 35 jaar">
+            <span class="journey-card-inner">
+              <span class="journey-card-face journey-card-front"><img src="assets/groeit-3.jpg" alt="Seniorenteam tijdens een training"><span class="journey-card-overlay"><b>18–35</b><strong>Presteren</strong><small>Ontdek meer <i>↗</i></small></span><em>03</em></span>
+              <span class="journey-card-face journey-card-back"><span class="card-back-top"><b>18–35</b><small>Terug <i>↺</i></small></span><strong>Presteren</strong><p>Recreatief of ambitieus: iedereen vindt het niveau dat past en de ploeg die bij je hoort.</p></span>
+            </span>
+          </button>
+        </article>
+        <article class="journey-card reveal">
+          <button class="journey-card-flip" type="button" aria-expanded="false" aria-label="Lees meer over Verbinden, 35 tot 60 jaar">
+            <span class="journey-card-inner">
+              <span class="journey-card-face journey-card-front"><img src="assets/groeit-4.jpg" alt="Ouders en trainers langs het voetbalveld"><span class="journey-card-overlay"><b>35–60</b><strong>Verbinden</strong><small>Ontdek meer <i>↗</i></small></span><em>04</em></span>
+              <span class="journey-card-face journey-card-back"><span class="card-back-top"><b>35–60</b><small>Terug <i>↺</i></small></span><strong>Verbinden</strong><p>Voetballen, coachen, organiseren en iets teruggeven: zo blijft de club van en voor iedereen.</p></span>
+            </span>
+          </button>
+        </article>
+        <article class="journey-card reveal">
+          <button class="journey-card-flip" type="button" aria-expanded="false" aria-label="Lees meer over Blijven, vanaf 60 jaar">
+            <span class="journey-card-inner">
+              <span class="journey-card-face journey-card-front"><img src="assets/groeit-5.jpg" alt="Walking Football-spelers op het veld"><span class="journey-card-overlay"><b>60+</b><strong>Blijven</strong><small>Ontdek meer <i>↗</i></small></span><em>05</em></span>
+              <span class="journey-card-face journey-card-back"><span class="card-back-top"><b>60+</b><small>Terug <i>↺</i></small></span><strong>Blijven</strong><p>Walking Football houdt lichaam, vriendschappen en verhalen in beweging. De derde helft inbegrepen.</p></span>
+            </span>
+          </button>
+        </article>
       </div>
     </section>
 
@@ -196,7 +224,7 @@
     </section>
 
     <section class="promise section" id="slot">
-      <svg class="promise-crest" viewBox="0 0 60 72" aria-hidden="true"><path d="M4 3h52v40c0 13-10 22-26 27C14 65 4 56 4 43V3Z" fill="#075034"/><path d="M7 6h46L7 58Z" fill="#f4f0e7"/><text x="15" y="21">S</text><text x="27" y="38">E</text><text x="41" y="56">V</text></svg>
+      <img class="promise-crest" src="assets/sev-logo.png" alt="SEV-logo">
       <p class="eyebrow reveal">Onze belofte</p>
       <h2 class="reveal">Waar je ook begint.<br>Hoe lang je ook blijft.</h2>
       <p class="script reveal">Bij SEV hoor je erbij.</p>

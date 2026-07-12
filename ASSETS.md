@@ -15,6 +15,11 @@ De website gebruikt tien door de gebruiker aangeleverde beelden:
 - `sev-de-veste.jpg` — vrijwilligers en het clubhuis
 - `sev-maatschappelijk.jpg` — de maatschappelijke club en de toekomst van De Veste
 
+## Logo en levenslijn
+
+- `sev-logo.png` — het door de gebruiker aangeleverde officiële logo, ongewijzigd in ontwerp en lokaal vrijgemaakt van de witte achtergrond. De PNG bevat transparantie.
+- `groeit-1.jpg` tot en met `groeit-5.jpg` — de vijf aangeleverde beelden in de levensfasekaarten bij “Je groeit”.
+
 ## Eerdere conceptbeelden
 
 De beelden in `assets/` zijn voor dit lokale concept gemaakt met de ingebouwde beeldgeneratie. Het zijn sfeerbeelden, geen documentaire foto's van echte SEV-leden.

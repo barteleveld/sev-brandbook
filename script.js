@@ -3,6 +3,15 @@ const header = document.querySelector('.site-header');
 const progress = document.querySelector('.scroll-progress span');
 const reveals = document.querySelectorAll('.reveal');
 const parallaxLayers = document.querySelectorAll('[data-parallax]');
+const journeyButtons = document.querySelectorAll('.journey-card-flip');
+
+journeyButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    const card = button.closest('.journey-card');
+    const isFlipped = card.classList.toggle('is-flipped');
+    button.setAttribute('aria-expanded', String(isFlipped));
+  });
+});
 
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach((entry) => {
