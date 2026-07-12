@@ -3,6 +3,7 @@ const header = document.querySelector('.site-header');
 const progress = document.querySelector('.scroll-progress span');
 const reveals = document.querySelectorAll('.reveal');
 const parallaxLayers = document.querySelectorAll('[data-parallax]');
+const chapters = document.querySelectorAll('.chapter');
 const journeyButtons = document.querySelectorAll('.journey-card-flip');
 
 const historyQuote = document.querySelector('.history-origin blockquote');
@@ -103,6 +104,12 @@ function updateScrollEffects() {
         const offset = (rect.top - window.innerHeight / 2) * speed;
         layer.style.transform = `translate3d(0, ${offset}px, 0) scale(1.04)`;
       }
+    });
+    chapters.forEach((chapter) => {
+      const rect = chapter.getBoundingClientRect();
+      const travel = Math.max(rect.height - window.innerHeight, 1);
+      const chapterProgress = Math.min(Math.max(-rect.top / travel, 0), 1);
+      chapter.style.setProperty('--chapter-progress', chapterProgress.toFixed(3));
     });
   }
   scheduled = false;
