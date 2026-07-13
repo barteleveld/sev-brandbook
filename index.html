@@ -10,6 +10,29 @@
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <div class="story-ball" aria-hidden="true">
+    <svg class="story-ball-core" viewBox="0 0 64 64" focusable="false">
+      <defs>
+        <radialGradient id="ball-surface" cx="31%" cy="24%" r="76%">
+          <stop offset="0" stop-color="#fffdf7"/>
+          <stop offset=".58" stop-color="#eee9dc"/>
+          <stop offset="1" stop-color="#cfc8b8"/>
+        </radialGradient>
+      </defs>
+      <circle cx="32" cy="32" r="29.5" fill="url(#ball-surface)" stroke="#0a4934" stroke-width="1.5"/>
+      <g fill="#07583d" stroke="#063f2d" stroke-width="1" stroke-linejoin="round">
+        <path d="M32 18.5 41 25l-3.4 10.6H26.4L23 25z"/>
+        <path d="m22 5.8 10-3.3 10 3.3-2.2 8.4L32 18.5l-7.8-4.3z"/>
+        <path d="m51.5 15.2 8 8.2-.3 11.2-8.1 2.1-5.8-8.4z"/>
+        <path d="m48.8 45.3-4.7 11.2-10.4 5-6.1-7.2 5.5-9.2z"/>
+        <path d="m15.2 45.3-7.4-8.7-3.1-10.9 7.8-4.5 7.1 7-1.9 10.1z"/>
+      </g>
+      <g fill="none" stroke="#0a4934" stroke-width="1.15" stroke-linecap="round" opacity=".8">
+        <path d="m24.2 14.2-11.7 7M39.8 14.2l11.7 1M45.3 28.3l-7.7 7.3 10.9 9.7M26.4 35.6l-8.7 2.7-2.5 7M33.1 45.1l.6 16.4"/>
+      </g>
+      <ellipse cx="23" cy="16" rx="9" ry="5" fill="#fff" opacity=".32" transform="rotate(-32 23 16)"/>
+    </svg>
+  </div>
 
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="SEV, terug naar boven">
@@ -65,8 +88,20 @@
       </div>
 
       <div class="history-origin reveal">
-        <img src="assets/sev-vaan.png" alt="Historische SEV-vaan">
-        <blockquote>De naam ontstond door “Vermaak en Sport” om te draaien. Vermaak werd Vriendschap — en Sport en Vriendschap was geboren.</blockquote>
+        <div class="history-origin-sticky">
+          <div class="history-mark-stage" role="img" aria-label="De historische SEV-vaan verandert tijdens het scrollen in het huidige SEV-schild">
+            <span class="history-mark-year history-mark-year-old">1962</span>
+            <span class="history-mark-year history-mark-year-new">2025</span>
+            <img class="history-mark history-mark-old" src="assets/sev-vaan.png" alt="">
+            <img class="history-mark history-mark-new" src="assets/sev-logo.png" alt="">
+            <span class="history-morph-meter"><i></i></span>
+          </div>
+          <div class="history-origin-copy">
+            <p class="eyebrow">Van vaan naar schild</p>
+            <blockquote>De naam ontstond door “Vermaak en Sport” om te draaien. Vermaak werd Vriendschap — en Sport en Vriendschap was geboren.</blockquote>
+            <p class="history-morph-caption"><span class="history-caption-old">Een tastbaar begin, gedragen door generaties.</span><span class="history-caption-new">Het vertrouwde schild keert terug als gezicht van de toekomst.</span></p>
+          </div>
+        </div>
       </div>
 
       <div class="timeline-wrap">
@@ -209,12 +244,14 @@
       </div>
       <div class="community-grid">
         <article class="community-card community-walk reveal">
+          <span class="community-walk-visual" aria-hidden="true">
+            <img class="community-walk-drone" src="assets/avond4daagse-drone.jpg" alt="">
+            <img class="community-walk-detail" src="assets/avond4daagse-wandelaars.jpg" alt="">
+          </span>
           <span class="community-number">4</span>
-          <div><small>Samen op pad</small><h3>Avond4Daagse</h3><p>Vier avonden wandelen, onderweg elkaar ontmoeten en samen finishen bij de club. SEV brengt Leidschendam letterlijk in beweging.</p></div>
+          <div class="community-walk-content"><small>Van boven naar dichtbij</small><h3>Avond4Daagse</h3><p>Vier avonden wandelen, onderweg elkaar ontmoeten en samen finishen bij de club. SEV brengt Leidschendam letterlijk in beweging.</p></div>
         </article>
-        <article class="community-card community-resto reveal">
-          <div><small>Samen aan tafel</small><h3>Buurtresto</h3><p>Een warme maaltijd en een open tafel in De Veste. Voor leden, buurtgenoten en iedereen die graag aanschuift.</p></div>
-        </article>
+        <article class="dept community-resto reveal"><button class="dept-flip" type="button" aria-expanded="false" aria-label="Lees meer over het Buurtresto"><span class="dept-inner"><span class="dept-face dept-front"><small>Samen aan tafel</small><h3>Buurtresto</h3><p>Een warme maaltijd en een open tafel in De Veste.</p><i>Ontdek meer &rarr;</i></span><span class="dept-face dept-back"><small>Buurtresto</small><h3>Iedereen kan aanschuiven.</h3><p>Voor leden, buurtgenoten en iedereen die graag samen eet. De Veste wordt een ontmoetingsplek waar een goede maaltijd mensen dichter bij elkaar brengt.</p><i>Terug &larr;</i></span></span></button></article>
         <article class="dept community-volunteers dept-volunteers reveal"><button class="dept-flip" type="button" aria-expanded="false" aria-label="Lees meer over Vrijwilligers"><span class="dept-inner"><span class="dept-face dept-front"><small>Voor de club</small><h3>Vrijwilligers</h3><p>De mensen die iedere training, wedstrijd en ontmoeting mogelijk maken.</p><i>Ontdek meer &rarr;</i></span><span class="dept-face dept-back"><small>Vrijwilligers</small><h3>De motor van SEV.</h3><p>Trainers, scheidsrechters, barvrijwilligers en organisatoren: samen zorgen zij dat iedereen zich thuis voelt.</p><i>Terug &larr;</i></span></span></button></article>
       </div>
       <p class="community-closing reveal">Een club voor iedereen betekent: <strong>ruimte maken voor meer dan voetbal.</strong></p>
