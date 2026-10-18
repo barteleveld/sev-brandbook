@@ -7,32 +7,10 @@
   <meta name="description" content="SEV — Eén club. Een leven lang.">
   <title>SEV — Eén club. Een leven lang.</title>
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="components.css">
 </head>
 <body>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
-  <div class="story-ball" aria-hidden="true">
-    <svg class="story-ball-core" viewBox="0 0 64 64" focusable="false">
-      <defs>
-        <radialGradient id="ball-surface" cx="31%" cy="24%" r="76%">
-          <stop offset="0" stop-color="#fffdf7"/>
-          <stop offset=".58" stop-color="#eee9dc"/>
-          <stop offset="1" stop-color="#cfc8b8"/>
-        </radialGradient>
-      </defs>
-      <circle cx="32" cy="32" r="29.5" fill="url(#ball-surface)" stroke="#0a4934" stroke-width="1.5"/>
-      <g fill="#07583d" stroke="#063f2d" stroke-width="1" stroke-linejoin="round">
-        <path d="M32 18.5 41 25l-3.4 10.6H26.4L23 25z"/>
-        <path d="m22 5.8 10-3.3 10 3.3-2.2 8.4L32 18.5l-7.8-4.3z"/>
-        <path d="m51.5 15.2 8 8.2-.3 11.2-8.1 2.1-5.8-8.4z"/>
-        <path d="m48.8 45.3-4.7 11.2-10.4 5-6.1-7.2 5.5-9.2z"/>
-        <path d="m15.2 45.3-7.4-8.7-3.1-10.9 7.8-4.5 7.1 7-1.9 10.1z"/>
-      </g>
-      <g fill="none" stroke="#0a4934" stroke-width="1.15" stroke-linecap="round" opacity=".8">
-        <path d="m24.2 14.2-11.7 7M39.8 14.2l11.7 1M45.3 28.3l-7.7 7.3 10.9 9.7M26.4 35.6l-8.7 2.7-2.5 7M33.1 45.1l.6 16.4"/>
-      </g>
-      <ellipse cx="23" cy="16" rx="9" ry="5" fill="#fff" opacity=".32" transform="rotate(-32 23 16)"/>
-    </svg>
-  </div>
 
   <header class="site-header" id="top">
     <a class="brand" href="#top" aria-label="SEV, terug naar boven">
@@ -70,10 +48,10 @@
       <p class="manifesto-line reveal">Niet alleen de plek waar we <em>voetballen.</em></p>
       <p class="manifesto-line reveal">De plek waar we <em>opgroeien,</em> elkaar vinden en blijven terugkomen.</p>
       <div class="facts" aria-label="SEV in cijfers">
-        <article class="fact reveal"><strong data-count="700" data-suffix="+">0</strong><span>leden, één familie</span></article>
-        <article class="fact reveal"><strong data-count="21">0</strong><span>jeugdteams</span></article>
-        <article class="fact reveal"><strong data-count="1962" data-plain="true">0</strong><span>het jaar waarin het begon</span></article>
-        <article class="fact reveal"><strong data-count="1">0</strong><span>club voor iedereen</span></article>
+        <article class="fact reveal"><strong data-count="700" data-suffix="+">700+</strong><span>leden, één familie</span></article>
+        <article class="fact reveal"><strong data-count="21">21</strong><span>jeugdteams</span></article>
+        <article class="fact reveal"><strong data-count="1962" data-plain="true">1962</strong><span>het jaar waarin het begon</span></article>
+        <article class="fact reveal"><strong data-count="1">1</strong><span>club voor iedereen</span></article>
       </div>
     </section>
 
@@ -87,8 +65,8 @@
         <p class="reveal">Sport en Vriendschap begon als een idee van een kleine groep Leidschendammers. Zonder geld, zonder eigen veld, maar met de overtuiging dat zaterdagvoetbal een thuis verdiende.</p>
       </div>
 
-      <div class="history-origin reveal">
-        <div class="history-origin-sticky">
+      <div class="history-origin">
+        <div class="history-origin-content">
           <div class="history-mark-stage" role="img" aria-label="De historische SEV-vaan verandert tijdens het scrollen in het huidige SEV-schild">
             <span class="history-mark-year history-mark-year-old">1962</span>
             <span class="history-mark-year history-mark-year-new">2025</span>
@@ -106,7 +84,7 @@
 
       <div class="timeline-wrap">
         <button class="scroll-arrow scroll-arrow-prev" type="button" aria-label="Bekijk eerdere jaren">&#8592;</button>
-        <div class="history-timeline" aria-label="Belangrijke momenten uit de geschiedenis van SEV">
+        <div class="history-timeline" tabindex="0" role="region" aria-label="Belangrijke momenten uit de geschiedenis van SEV">
         <article class="history-year reveal"><b>1960</b><h3>De naam</h3><p>De sportvereniging Sport en Vriendschap ontstaat met korfbal, judo en gymnastiek.</p></article>
         <article class="history-year reveal"><b>1962</b><h3>De voetbalclub</h3><p>Op 1 oktober wordt de voetbalvereniging opgericht. De vijf voorlopige bestuursleden leggen ieder tien gulden in.</p></article>
         <article class="history-year reveal"><b>1965</b><h3>Een eigen veld</h3><p>SEV krijgt op 7 augustus een speelveld op sportcomplex De Heuvel. Voor het eerst zijn niet alle wedstrijden uit.</p></article>
@@ -151,7 +129,7 @@
         <p class="reveal">Iedere levensfase heeft een eigen ritme. Bij SEV blijf je onderdeel van hetzelfde verhaal.</p>
       </div>
       <p class="scroll-hint" aria-hidden="true">Veeg naar links voor meer <span>&rarr;</span></p>
-      <div class="journey-track">
+      <div class="journey-track" tabindex="0" role="region" aria-label="Levensfasen bij SEV, horizontaal scrollbaar">
         <article class="journey-card reveal">
           <button class="journey-card-flip" type="button" aria-expanded="false" aria-label="Lees meer over Spelen, 2 tot 6 jaar">
             <span class="journey-card-inner">
@@ -192,6 +170,11 @@
             </span>
           </button>
         </article>
+      </div>
+      <div class="journey-navigation" aria-label="Bladeren door levensfasen">
+        <button class="journey-prev" type="button" aria-label="Vorige levensfase">&#8592;</button>
+        <span>Een leven lang. Ontdek alle vijf de fases.</span>
+        <button class="journey-next" type="button" aria-label="Volgende levensfase">&#8594;</button>
       </div>
     </section>
 
@@ -243,7 +226,7 @@
         <p class="reveal">SEV is ook een vertrekpunt, een eettafel en een plek waar mensen iets voor elkaar doen. Hier wordt de club onderdeel van de buurt.</p>
       </div>
       <div class="community-grid">
-        <article class="community-card community-walk reveal">
+        <article class="community-card community-walk">
           <span class="community-walk-visual" aria-hidden="true">
             <img class="community-walk-drone" src="assets/avond4daagse-drone.jpg" alt="">
             <img class="community-walk-detail" src="assets/avond4daagse-wandelaars.jpg" alt="">
@@ -259,12 +242,42 @@
 
     <section class="values section" aria-labelledby="values-title">
       <div class="section-kicker reveal"><span>05</span> Waar we in geloven</div>
-      <h2 id="values-title" class="sr-only">Onze waarden</h2>
+      <div class="values-layout">
+        <div class="values-art reveal">
+          <p class="eyebrow">Vier waarden. Eén thuis.</p>
+          <h2 id="values-title">Hier spelen we<br><span class="script">samen.</span></h2>
+          <div class="values-pitch" aria-hidden="true">
+            <svg viewBox="0 0 440 510" fill="none" focusable="false">
+              <defs>
+                <radialGradient id="pitch-light"><stop stop-color="#79db74" stop-opacity=".19"/><stop offset="1" stop-color="#79db74" stop-opacity="0"/></radialGradient>
+              </defs>
+              <ellipse cx="220" cy="260" rx="215" ry="230" fill="url(#pitch-light)"/>
+              <g stroke="#e9e2ce" stroke-width="1.2" opacity=".5">
+                <path class="pitch-line" pathLength="1" d="M70 60H370V450H70Z"/>
+                <path class="pitch-line" pathLength="1" d="M70 255H370M220 210a45 45 0 1 1 0 90 45 45 0 1 1 0-90"/>
+                <path class="pitch-line" pathLength="1" d="M135 60v68h170V60M180 60v25h80V60M135 450v-68h170v68M180 450v-25h80v25"/>
+              </g>
+              <g stroke="#79db74" stroke-width="1.6" stroke-linecap="round">
+                <path class="pitch-line pitch-connection" pathLength="1" d="M124 346Q270 350 303 184Q250 125 133 161Q119 228 220 255Q297 306 303 346"/>
+              </g>
+              <g class="pitch-points" fill="#79db74">
+                <circle cx="124" cy="346" r="5"/><circle cx="303" cy="184" r="5"/><circle cx="133" cy="161" r="5"/><circle cx="303" cy="346" r="5"/>
+              </g>
+              <g class="pitch-labels" fill="#e9e2ce" font-size="10" letter-spacing="2">
+                <text x="86" y="374">PLEZIER</text><text x="265" y="166">VERBINDING</text>
+                <text x="86" y="143">ONTWIKKELING</text><text x="270" y="374">RESPECT</text>
+              </g>
+              <image class="pitch-crest" href="assets/sev-logo.png" x="186" y="218" width="68" height="74"/>
+            </svg>
+          </div>
+          <p class="values-art-caption">De lijnen verbinden ons.<br>De mensen maken de club.</p>
+        </div>
       <div class="value-list">
         <article class="value-row reveal"><b>01</b><h3>Plezier</h3><p>Voetbal is leuk. Dat is de basis voor alles wat we doen.</p></article>
         <article class="value-row reveal"><b>02</b><h3>Verbinding</h3><p>Samen zijn we SEV. Iedereen hoort erbij.</p></article>
         <article class="value-row reveal"><b>03</b><h3>Ontwikkeling</h3><p>Iedere dag een beetje beter — als speler én als mens.</p></article>
         <article class="value-row reveal"><b>04</b><h3>Respect</h3><p>Sportief, sociaal en betrokken. Zo spelen we.</p></article>
+      </div>
       </div>
     </section>
 
@@ -297,9 +310,9 @@
   </main>
 
   <footer><span>SEV · Sport &amp; Vriendschap sinds 1962</span><span>Sportpark Kastelenring · Leidschendam</span><span>Eén club · Een leven lang</span></footer>
-  <dialog class="photo-lightbox" aria-label="Vergrote historische foto">
+  <dialog class="photo-lightbox" aria-labelledby="photo-title" aria-describedby="photo-description">
     <button class="lightbox-close" type="button" aria-label="Sluit foto">&times;</button>
-    <figure><img src="" alt=""><figcaption><b></b><p></p></figcaption></figure>
+    <figure><img alt=""><figcaption><b id="photo-title"></b><p id="photo-description"></p></figcaption></figure>
   </dialog>
   <script src="script.js"></script>
 </body>
